@@ -151,3 +151,8 @@ MIT — free to use, modify, and share.
 
 *Made with 🧬 by 大侠 & 蟹老板*
 *CEF Powered — Connect Everything Forever*
+
+---
+
+*CEF Powered — Connect Everything Forever*
+*由大侠 & 蟹老板共同维护*
