@@ -1,0 +1,15 @@
+{
+  "project": "团队知识库",
+  "type": "wiki",
+  "status": "active",
+  "departments": ["研发", "销售", "人事"],
+  "last_updated": "2026-06-21",
+  "stats": {
+    "total_docs": 47,
+    "active_contributors": 5
+  },
+  "standards": {
+    "naming": "部门_文档名.md",
+    "review": "PR + 至少1人审核"
+  }
+}

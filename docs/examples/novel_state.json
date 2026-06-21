@@ -1,0 +1,19 @@
+{
+  "project": "我的小说",
+  "type": "novel",
+  "status": "writing",
+  "current_chapter": 3,
+  "total_chapters": 20,
+  "characters": {
+    "主角": "尚未命名，少年",
+    "配角1": "尚未命名，老者"
+  },
+  "progress": {
+    "outline": "done",
+    "chapter_1": "draft",
+    "chapter_2": "draft",
+    "chapter_3": "writing"
+  },
+  "timeline": "架空古代",
+  "themes": ["成长", "友情", "冒险"]
+}
